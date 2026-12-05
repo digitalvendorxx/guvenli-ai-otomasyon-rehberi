@@ -1,0 +1,51 @@
+{
+  "_aciklama": "Bos teslim sozlesmesi ornegi; gercek dosya, kimlik veya onay tasimaz. null alanlar tamamlanmis sayilmaz.",
+  "manifest_surumu": "ornek-v1",
+  "urun_baglami": null,
+  "sahip_baglami": null,
+  "kaynak": {
+    "dosya": null,
+    "sha256": null,
+    "piksel_en": null,
+    "piksel_boy": null,
+    "renk_profili": null,
+    "kalite_politikasi_surumu": null,
+    "onay_kaniti": null
+  },
+  "galeri": [],
+  "galeri_ogesi_sozlesmesi": {
+    "dosya": null,
+    "rol": null,
+    "kaynak_sha256": null,
+    "cikti_sha256": null,
+    "kaynak_sadakati_karari": null,
+    "fiziksel_olcek_referansi": null,
+    "inceleme_politikasi_surumu": null,
+    "onay_kaniti": null
+  },
+  "uretim": {
+    "dosya": null,
+    "bitmis_urun_olcu_birimi": null,
+    "bitmis_urun_en": null,
+    "bitmis_urun_boy": null,
+    "kesim_yolu_sinir_kutusu": null,
+    "ic_renk_payi": null,
+    "dis_tasma_payi": null,
+    "tedarikci_profili_surumu": null
+  },
+  "belgeler": {
+    "orijinal_cok_sayfali_belge": null,
+    "onizlemeli_tam_kopya": null,
+    "tedarikci_tek_sayfa_formu": null,
+    "mevcut_etiket_bicimlenmis_kopya": null
+  },
+  "dogrulama": {
+    "render_incelendi": false,
+    "olculer_dogrulandi": false,
+    "barkod_dogrulandi": false,
+    "orijinal_sayfalar_korundu": false,
+    "musteri_proof_onayi_gercekten_var": false,
+    "yukleme_yapildi": false,
+    "uzak_dosya_dogrulandi": false
+  }
+}

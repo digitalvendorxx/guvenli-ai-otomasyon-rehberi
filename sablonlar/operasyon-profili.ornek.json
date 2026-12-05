@@ -1,0 +1,65 @@
+{
+  "_aciklama": "Sentetik tasarim ornegidir. Hicbir araca kendiliginden yetki veya ayar uygulamaz. null limitler doldurulmadan ucretli ya da dis yazma islemi baslatilmaz.",
+  "profil_surumu": "ornek-v1",
+  "ortam": "yerel-sentetik",
+  "islem_yetkileri": {
+    "yerel_inceleme": true,
+    "sentetik_test": true,
+    "dis_okuma": false,
+    "dis_yazma": false,
+    "ucretli_istek": false,
+    "yayin": false,
+    "kullanici_tarayicisi": false
+  },
+  "hedef": {
+    "hesap_referansi": null,
+    "magaza_referansi": null,
+    "kaynak_referansi": null
+  },
+  "saglayici": {
+    "profil_referansi": null,
+    "parti_boyunca_sabit": true,
+    "sessiz_fallback": false,
+    "istek_sonucu_belirsizse_yeni_ucretli_istek": false
+  },
+  "sinirlar": {
+    "para_birimi": null,
+    "is_toplam_butcesi": null,
+    "ucretli_istek_ust_siniri": null,
+    "urun_omru_kurtarma_ust_siniri": null,
+    "eszamanli_is_ust_siniri": null,
+    "istek_zaman_asimi": null
+  },
+  "tekillik": {
+    "referans_kapsami": "sahip",
+    "tasarim_tarifi_kapsami": "ortak-varlik-havuzu",
+    "artwork_kapsami": "ortak-varlik-havuzu",
+    "ayni_is_retry_kimligi_korunur": true,
+    "arsiv_kullanilmis_rezervasyonu_bosaltir": false
+  },
+  "gorsel": {
+    "kaynak_onayi_tam_hash_ve_politikaya_bagli": true,
+    "her_mockup_ayni_kaynagi_kullanir": true,
+    "ilk_gorsel_uygulanmis_mockup": true,
+    "yukleme_retry_yeniden_uretir": false
+  },
+  "kargo": {
+    "tasiyici_yasak_listesi": [],
+    "izinli_servis_yoksa_dur": true,
+    "otomatik_satinalma": false,
+    "uretim_minimum_kargo_tutari": null
+  },
+  "icerik": {
+    "cikti": "yerel-inceleme-taslagi",
+    "platform_kurallari_dogrulandi": false,
+    "baslik_editor_limit": null,
+    "platform_etiket_limit": null,
+    "dogrulanmamis_metrik_uret": false
+  },
+  "veri": {
+    "sentetik_ornek_zorunlu": true,
+    "ham_payload_logla": false,
+    "log_saklama_suresi": null,
+    "dis_saglayiciya_gonderilebilir_alanlar": []
+  }
+}

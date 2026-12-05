@@ -1,0 +1,30 @@
+# Sürüm notları
+
+[Ana dizin](README.md)
+
+## 2.0 — Uygulama sözleşmeleri ve niş senaryolar
+
+Temel rehber, proje talimatı ve görev metni korunarak ayrıntılı modüller eklendi. İlk sürümün genel ilkeleri; belirli hata ve operasyon sınırlarında uygulanabilecek sözleşmelere genişletildi.
+
+- Referans, tasarım tarifi ve artwork için farklı tekillik kapsamları.
+- Dokunulmamış referans değiştirme ile oluşmuş kaynağın revizyon kurtarmasının ayrılması.
+- Dosyanın tam içeriğine ve politika sürümüne bağlı kaynak/mockup onayı.
+- Ücretli inceleme/üretim belirsizliği ve ömür boyu kurtarma sayaçları.
+- Yeni görsel üretmeden kısmi dış yüklemeye devam etme; kayıp taslak için açık ikame.
+- Sipariş satırı/denemesi, iptali koruyan sync ve sabit tarihsel parti.
+- Tam/kısmi iade, görünür audit satırı, hariç toplamlar ve bilinmeyen fatura dağılımı.
+- Malzeme/ölçü fiyatı, numune, tarihsel snapshot ve sunucuda minimumlar.
+- Taşıyıcı politikasını otomatik seçimde de uygulama; mevcut etiket ve takip bağını koruma.
+- Fiziksel kesim sınırı, ayrı tam orijinal ve tek sayfalık tedarikçi formu.
+- Lease/fencing, dış sonuç uzlaştırma ve çökme pencereleri.
+- Trigger/migration bağımlılığı ve ortak hedefte yayın sıralama.
+- Birincil başarı/ikincil yenileme hatası, hesap bağlamı ve form odağı.
+- Ödeme linki, webhook ve erişim hakkının birlikte kontrol edilmesi.
+- Sentetik veriyle paylaşım, yayın metadata'sı ve temiz görev devri.
+- Uyarlanabilir JSON profilleri, manifestler ve operasyon kayıt şablonları.
+
+Bu değişiklikler çalışan bir entegrasyon veya yapılmış test iddiası değildir. Kabul senaryoları ve boş şablonlar, gerçek projeye uyarlanacak tasarım materyalidir.
+
+## 1.0 — Temel çalışma çerçevesi
+
+Güvenli AI geliştirme, otomasyon ve SEO için genel rehber; kısa proje kuralları ve görev şablonu yayınlandı.

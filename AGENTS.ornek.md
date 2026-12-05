@@ -82,3 +82,18 @@ Alanlar doldurulmadıysa yalnızca güvenle yapılabilecek inceleme ve hazırlı
 - Teslimde sonucu, çalıştırılan kontrolleri, değişen dosyaları ve kalan sınırları açıkça yaz.
 
 Bu talimatlar platformun güvenlik ve izin sınırlarını aşma yetkisi vermez. Kritik kuralları uygulama ve testlerde de uygula.
+
+## İhtiyaca göre ayrıntılı modül seç
+
+Paketi projeye alıyorsan aşağıdaki yolları gerçek proje yerleşimine uyarlayarak kullan. Hepsini her görevde yüklemek zorunda değilsin.
+
+- SEO ve etiket düzenleme: [03](docs/03-pazaryeri-seo-ve-etiketler.md).
+- Referans ve görsel üretim: [04](docs/04-referanstan-ozgun-tasarim.md), [05](docs/05-gorsel-kalite-ve-mockup.md).
+- Baskı/tedarikçi dosyası: [06](docs/06-baski-kesim-ve-tedarikci-dosyalari.md).
+- Sipariş, finans ve teklif: [07](docs/07-siparis-kimligi-ve-durumlar.md), [08](docs/08-finans-iade-ve-mutabakat.md), [09](docs/09-fiyatlandirma-ve-birimler.md).
+- Kargo ve takip: [10](docs/10-kargo-ve-takip.md).
+- Kuyruk, ücretli tekrar ve yükleme kurtarma: [11](docs/11-kuyruk-idempotency-ve-isci.md), [12](docs/12-saglayici-hatalari-ve-maliyet.md), [13](docs/13-yarim-kalan-yayin-kurtarma.md).
+- Veri tabanı/yayın: [14](docs/14-veritabani-ve-migrasyon.md), [15](docs/15-eszamanli-gelistirme-ve-release.md).
+- Kullanıcı akışı ve güvenlik: [16](docs/16-urun-akislari-ve-dogru-geribildirim.md), [17](docs/17-guvenlik-ve-veri-sizintisi.md).
+- Görev devri ve kabul: [18](docs/18-ajan-hafiza-ve-handoff.md), [19](docs/19-kabul-testleri-ve-senaryolar.md).
+- Ödeme/erişim: [20](docs/20-odeme-webhook-ve-erisim.md), [21](docs/21-oturum-erisim-ve-entegrasyon-sozlesmesi.md).

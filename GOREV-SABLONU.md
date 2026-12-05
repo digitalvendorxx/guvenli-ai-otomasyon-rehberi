@@ -13,6 +13,15 @@ Bu metni kendi görevin için doldur. Sır, müşteri verisi, gerçek sipariş v
 - Değiştirilebilecek alanlar: [DOLDUR]
 - Korunacak alanlar ve mevcut davranış: [DOLDUR]
 - Kullanılabilecek veri: [SENTETİK / AÇIK VERİ / YETKİLİ VERİNİN SINIRLI KAPSAMI]
+- İlgili ayrıntılı modüller: [ANA DİZİNDEN SEÇ; HEPSİNİ YÜKLEMEK ZORUNLU DEĞİL]
+
+## Kritik değişmezler ve kurtarma
+
+- Aynı işin tekrarında korunacak kimlik ve kayıtlar: [DOLDUR]
+- Yeni revizyon veya ikameyi hangi koşul açabilir: [DOLDUR / UYGULANMAZ]
+- Belirsiz dış sonuçta yapılmayacak işlem: [DOLDUR]
+- Bilinmeyen veri ve maliyet nasıl gösterilecek: [DOLDUR]
+- Birincil işlem ile ikincil yenilemenin başarı ölçütleri: [AYRI TANIMLA]
 
 ## İşlem yetkisi
 
