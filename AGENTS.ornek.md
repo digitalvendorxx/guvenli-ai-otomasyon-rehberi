@@ -2,6 +2,8 @@
 
 Bu dosya bir örnektir. Projeye uygulamadan önce aşağıdaki alanları doldur ve mevcut talimatlarla birleştir. Gizli bilgi ekleme. Bu dosya erişim izni veya yayın yetkisi vermez.
 
+Etsy Personal/Seller API görevinde kapsamı [ayıklanmış Etsy profili](ETSY-PERSONAL-API.md) ve [Etsy örnek JSON](sablonlar/etsy-personal-api-profili.ornek.json) ile daralt. Genel modülleri otomatik API izni sayma. Gerçek app türünü, onaylı amacı, mağaza ve OAuth kapsamını doğrula; yeni Seller App ile mevcut Personal App'i aynı erişim modeli sanma.
+
 ## Proje bağlamı
 
 - Proje amacı: [DOLDUR]
@@ -65,7 +67,8 @@ Alanlar doldurulmadıysa yalnızca güvenle yapılabilecek inceleme ve hazırlı
 
 ## Algoritma ve SEO
 
-- Fotoğrafın yükleme kopyasında gömülü C2PA / Content Credentials bloğunu kaldır; orijinali koru ve son dosyada yokluğu desteklenen araçla doğrula. Renk/yönelim/kaliteyi koru; yeni dosya hash'ini ayrı türev kabul kaydına bağla ve gerekli platform beyanlarını sürdür.
+- C2PA kaldırmayı Etsy API uyum şartı sayma veya otomatik başlatma. Yalnızca ayrıca istenen izinli yerel metadata işleminde orijinali koru, son dosyada sonucu doğrula ve yeni hash'i türev kabul kaydına bağla.
+- Etsy API verisiyle analitik/AI hattı veya rakip taraması için genel OAuth erişimini yeterli izin sayma; kullanım koşullarındaki gerekli açık yazılı Etsy iznini doğrulamadan başlatma.
 - Girdileri, birimleri, boş/sıfır ayrımını, yuvarlama ve sınır kurallarını açık tut.
 - Bilinmeyen maliyeti sıfır veya tahmini veriyi doğrulanmış veri gibi gösterme.
 - İç puanı arama motorunun ya da pazaryerinin gerçek sıralama puanı gibi sunma.

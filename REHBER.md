@@ -1,6 +1,8 @@
 # Güvenli AI Geliştirme, Otomasyon ve SEO Çalışma Standardı
 
-Sürüm: 2.1 · Dil: Türkçe · Biçim: paylaşılabilir çalışma rehberi
+Sürüm: 2.2 · Dil: Türkçe · Biçim: paylaşılabilir çalışma rehberi
+
+Etsy Personal/Seller API görevlerinde önce [ayıklanmış Etsy profilini](ETSY-PERSONAL-API.md) kullanın. Genel rehberdeki finans, hosting, AI analizi veya metadata adımları Etsy erişiminin parçası ya da Etsy'nin zorunluluğu olarak yorumlanmaz.
 
 Bu dosya temel çerçevedir. Ayrıntılı uygulama sözleşmeleri, hata senaryoları ve şablonlar için [25 modüllük ana dizini](README.md) kullanın. Referans tekilliği, kalite kanıtı, ücretli kurtarma, sipariş/finans, migration, ödeme erişimi, tarayıcı/hesap sınırı, duplicate ilan, ortak istek kotası ve C2PA temizliği ayrı dosyalarda açılmıştır.
 

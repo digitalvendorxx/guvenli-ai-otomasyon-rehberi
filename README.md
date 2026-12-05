@@ -1,6 +1,8 @@
 # Güvenli AI Geliştirme ve Otomasyon Çalışma Sistemi
 
-**Sürüm 2.1 — 25 uygulama modülü, 9 uyarlama şablonu ve temel çalışma rehberi.**
+**Sürüm 2.2 — 25 uygulama modülü, 10 uyarlama şablonu ve Etsy için ayıklanmış profil.**
+
+**Etsy Personal/Seller API kullanımı için başlangıç: [ayıklanmış Etsy profili](ETSY-PERSONAL-API.md).** Bu profil, genel derslerden kapsam dışı olanları çıkarır; güncel erişim türleri, OAuth, anahtar düzeyinde kota ve veri kullanım kısıtlarını kaynaklarıyla açıklar. Aşağıdaki genel modüller kendiliğinden Etsy izin veya zorunluluğu sayılmaz. C2PA kaldırma Etsy profilinin zorunlu adımı değildir.
 
 AI ile araç, pazaryeri içerik sistemi ve operasyon otomasyonu geliştirenler için Türkçe çalışma standardı. Odak; aynı işi iki kez yapmamak, belirsiz dış sonuçta ücretli döngüye girmemek, yanlış hesaba yazmamak ve sonucu doğrulamadan tamamlandı dememektir.
 
@@ -75,6 +77,7 @@ Modüller; veri alanları, değişmezler, karar tabloları, hata/kurtarma senary
 | [Görev devri](sablonlar/gorev-devri.md) | Teşhis, uygulama, yerel kontrol ve dış doğrulamayı ayrı aktarma |
 | [Tedarikçi dosya profili](sablonlar/tedarikci-dosya-profili.md) | Ölçü/tolerans, kesim, belge sayfa rolü ve mevcut etiket gereksinimleri |
 | [Yükleme öncesi kontrol](sablonlar/yukleme-oncesi-kontrol.md) | Tarayıcı/hesap, duplicate, ortak kota, C2PA ve fotoğraf türevi kabul kapısı |
+| [Etsy Personal/Seller API profili](sablonlar/etsy-personal-api-profili.ornek.json) | Gerçek erişim türü/mağaza/scope doğrulaması, API-key kotası ve varsayılan kapalı özel veri kullanımları |
 
 Boş veya null alanlar tamamlanmış bilgi değildir. Özellikle hedef, bütçe ve izin alanları doldurulmadan bunlara bağlı dış işlem başlatılmaz. Şablonların gerçek verilerle doldurulmuş özel kopyalarını bu depoya geri koymayın.
 

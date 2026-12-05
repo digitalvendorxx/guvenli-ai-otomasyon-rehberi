@@ -4,6 +4,8 @@
 
 Gerçek hesap ve dosya bilgileriyle doldurulmuş kopya özel tutulur. Bu şablon yayın yetkisi vermez.
 
+Etsy Personal/Seller API görevinde önce [ayıklanmış profili](../ETSY-PERSONAL-API.md) uygula. Buradaki metadata adımları ayrıca istenen yerel dosya görevi içindir; Etsy API zorunluluğu değildir.
+
 ## Operasyon kanalı ve hesap
 
 - [ ] ChatGPT dahili tarayıcısı hesap operasyonunda kullanılmıyor.
@@ -28,7 +30,9 @@ Gerçek hesap ve dosya bilgileriyle doldurulmuş kopya özel tutulur. Bu şablon
 - [ ] İstek birleştirme/cache uygun; terminal polling durmuş.
 - [ ] Hesap/anahtar/proxy döndürerek kota aşılmıyor.
 
-## Fotoğraf kopyası
+## İsteğe bağlı fotoğraf metadata işlemi
+
+Bu bölüm yalnızca ayrıca yetkilendirilmiş C2PA kaldırma işlemi varsa uygulanır; diğer görevlerde uygulanmaz olarak işaretlenir.
 
 - [ ] Orijinal/master korunmuş.
 - [ ] Yükleme kopyasında C2PA okuma ve kaldırma desteği doğrulanmış.

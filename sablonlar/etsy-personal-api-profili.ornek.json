@@ -1,0 +1,61 @@
+{
+  "_aciklama": "Yerel tasarim ornegidir; Etsy onayi veya calisan config degildir. null alanlar dogrulanmadan dis cagri baslatilmaz. Genel profil yerine Etsy kapsaminda bu secim kullanilir.",
+  "profil_surumu": "etsy-ornek-v1",
+  "erisim": {
+    "app_turu": null,
+    "onayli_kullanim_amaci": null,
+    "portal_erisim_dogrulandi": false,
+    "izinli_shop_id_listesi": [],
+    "oauth_scope_listesi": [],
+    "oauth_ve_magaza_sahipligi_dogrulandi": false,
+    "baska_saticilara_hizmet": false,
+    "ozel_otomatik_veri_kullanimi_icin_yazili_etsy_izni_dogrulandi": false
+  },
+  "yetki": {
+    "chatgpt_dahili_tarayicisinda_hesap_operasyonu": false,
+    "parola_ve_cerez_toplama": false,
+    "dis_okuma": false,
+    "etsy_taslak_olusturma": false,
+    "etsy_kayit_guncelleme": false,
+    "etsy_yayin": false,
+    "varsayilan_cikti": "yerel-inceleme-taslagi"
+  },
+  "baglanti": {
+    "ayni_mantiksal_bagi_cogalt": false,
+    "dis_hesabi_sessiz_degistir": false,
+    "izinli_hedefler_portal_erisiminden_dogrulanir": true
+  },
+  "ilan": {
+    "mevcut_dis_kimlik_ve_gecmisi_kontrol_et": true,
+    "duplicate_create_engeli": true,
+    "belirsiz_create_sonucunu_uzlastir": true,
+    "genel_etsy_idempotency_destegi_varsay": false,
+    "eksik_envanter_okumasini_yok_say": false
+  },
+  "kota": {
+    "kapsam": "etsy-api-key",
+    "qps": null,
+    "qpd": null,
+    "qpd_penceresi": "rolling-24h",
+    "surecler_arasi_ortak_limiter": true,
+    "retry_after_saniyesini_uygula": true,
+    "sinirli_backoff": true,
+    "terminal_polling_dur": true,
+    "ek_anahtar_veya_uygulamayla_limit_as": false
+  },
+  "veri_kullanimi": {
+    "gerekli_en_az_veri": true,
+    "api_verisi_icin_saklama_suresi": null,
+    "api_icerigi_ile_rakip_analizi": false,
+    "api_icerigi_ile_analitik_ai_ml_hatti": false,
+    "izinsiz_scraping": false,
+    "api_verisiyle_harici_musteri_bildirimi": false,
+    "etsy_checkout_disina_yonlendirme": false
+  },
+  "yerel_dosya": {
+    "c2pa_kaldirma_zorunlu": false,
+    "otomatik_c2pa_kaldirma": false,
+    "metadata_islemi_ayri_kullanici_talebi_gerektirir": true,
+    "orijinali_koru": true
+  }
+}

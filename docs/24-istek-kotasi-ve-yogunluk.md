@@ -6,6 +6,8 @@
 
 ## 1. Kotaları ayrı tanımla
 
+Etsy için özel kapsam: [güncel oran sınırı belgesi](https://developers.etsy.com/documentation/essentials/rate-limits/) QPS ve QPD'yi API anahtarı düzeyinde uyguluyor; QPD kayan 24 saatlik pencere kullanıyor. Her OAuth hesabına ayrı tam kota verme veya gece yarısında sayacı sıfırlama varsayımı kullanma. Gerçek sınırları uygulama Portal'ı ve yanıt başlıklarından doğrula.
+
 | Sınır | Ne için? |
 |---|---|
 | Uygulama genel kotası | Ortak API anahtarı veya proje kapasitesi |

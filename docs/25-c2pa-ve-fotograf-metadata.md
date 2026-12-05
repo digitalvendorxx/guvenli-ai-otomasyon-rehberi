@@ -2,7 +2,9 @@
 
 [Ana dizin](../README.md) · [Görsel kalite ve makbuz](05-gorsel-kalite-ve-mockup.md)
 
-Bu profilde fotoğrafın yükleme kopyasındaki gömülü C2PA / Content Credentials bloğu kaldırılır. Orijinal dosya korunur. Bu, şu an verilmiş bir fotoğrafı dönüştüren betik değil; uygulanacak dosya işleme ve kabul sözleşmesidir.
+Bu modül, ayrıca istenen izinli yerel metadata görevinde fotoğrafın yükleme kopyasındaki gömülü C2PA / Content Credentials bloğunun kaldırılmasını tarif eder. Orijinal dosya korunur. Bu, şu an verilmiş bir fotoğrafı dönüştüren betik değil; uygulanacak dosya işleme ve kabul sözleşmesidir.
+
+**Etsy Personal/Seller API profilinin zorunlu adımı değildir.** Etsy görevi için [ayıklanmış profili](../ETSY-PERSONAL-API.md) kullanın. Bu işlemi Etsy uyumu, SEO avantajı veya tespit önleme şartı diye sunmayın; ayrıca istenmedikçe başlatmayın.
 
 C2PA, içeriğin kaynağı ve yapılan işlemlerle ilgili imzalı manifestler taşıyabilir. Kaldırma sonrasında bu gömülü kanıt teslim kopyasında bulunmayabilir. Dosyanın bu geçmişini silerek yeniden imzalanmış veya doğrulanmış gibi gösterme; platformun gerekli içerik beyanları ve kullanım hakları korunmalıdır.
 

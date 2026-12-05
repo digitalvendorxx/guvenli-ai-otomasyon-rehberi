@@ -1,6 +1,6 @@
 {
-  "_aciklama": "Sentetik tasarim ornegidir. Hicbir araca kendiliginden yetki veya ayar uygulamaz. null limitler doldurulmadan ucretli ya da dis yazma islemi baslatilmaz.",
-  "profil_surumu": "ornek-v2",
+  "_aciklama": "Genel sentetik tasarim ornegidir. Etsy gorevinde etsy-personal-api-profili.ornek.json ile kapsami daralt. Hicbir araca kendiliginden yetki uygulamaz; null limitler doldurulmadan ucretli veya dis yazma islemi baslatilmaz.",
+  "profil_surumu": "ornek-v3",
   "ortam": "yerel-sentetik",
   "islem_yetkileri": {
     "yerel_inceleme": true,
@@ -65,11 +65,14 @@
     "yukleme_retry_yeniden_uretir": false,
     "metadata": {
       "orijinali_koru": true,
-      "teslim_kopyasinda_gomulu_c2pa_kaldir": true,
-      "son_dosyada_yokluk_dogrulamasi_zorunlu": true,
-      "bilinmeyen_okuma_sonucunda_yukleme": false,
-      "renk_yonelim_alfa_ve_kaliteyi_koru": true,
-      "yeni_hash_icin_turev_kabul_kaydi_zorunlu": true,
+      "teslim_kopyasinda_gomulu_c2pa_kaldir": false,
+      "metadata_islemi_ayri_talep_gerektirir": true,
+      "yalnizca_c2pa_islemi_istenirse_kabul_kosullari": {
+        "son_dosyada_yokluk_dogrulamasi_zorunlu": true,
+        "bilinmeyen_okuma_sonucunda_yukleme": false,
+        "renk_yonelim_alfa_ve_kaliteyi_koru": true,
+        "yeni_hash_icin_turev_kabul_kaydi_zorunlu": true
+      },
       "gerekli_platform_beyanlarini_koru": true
     }
   },

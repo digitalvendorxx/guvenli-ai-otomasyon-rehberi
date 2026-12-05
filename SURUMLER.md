@@ -2,6 +2,16 @@
 
 [Ana dizin](README.md)
 
+## 2.2 — Etsy Personal/Seller API için kapsam elemesi
+
+- Önceki 50 ders, uygulanabilir çekirdek/ifadesi düzeltilen/kapsam dışı olarak eşlendi.
+- Güncel Seller App, mevcut Personal App ve Commercial Access ayrımı resmî kaynaklarla açıklandı.
+- Harici ödeme, yerel muhasebe, hosting/deploy ve genel veri tabanı işleri Etsy API çekirdeğinden ayrıldı.
+- C2PA kaldırma zorunlu varsayılan olmaktan çıkarıldı; ayrı talep gerektiren yerel dosya işlemi olarak tutuldu.
+- API-key düzeyinde QPS/QPD, kayan 24 saat, OAuth ve izinli mağaza kontrolü netleştirildi.
+- Genel erişimin scraping, API içerikli analitik/AI veya harici müşteri bildirimi için gerekli özel yazılı izin yerine geçmediği açıklandı.
+- Ayrı Etsy profil JSON'u eklendi; gerçek hesap veya uygulama onayı doğrulandığı iddia edilmedi.
+
 ## 2.1 — Hesap, duplicate, istek yoğunluğu ve C2PA
 
 - ChatGPT dahili tarayıcısında mağaza ve hesap operasyonu yapmama kuralı.
