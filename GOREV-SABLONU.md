@@ -22,6 +22,9 @@ Bu metni kendi görevin için doldur. Sır, müşteri verisi, gerçek sipariş v
 - Belirsiz dış sonuçta yapılmayacak işlem: [DOLDUR]
 - Bilinmeyen veri ve maliyet nasıl gösterilecek: [DOLDUR]
 - Birincil işlem ile ikincil yenilemenin başarı ölçütleri: [AYRI TANIMLA]
+- Tek aktif hesap bağı ve mevcut taslak/ilan kontrolü: [DOLDUR]
+- Ortak istek limiti, cooldown ve terminal polling davranışı: [DOLDUR]
+- Fotoğraf tesliminde C2PA kaldırma ve türev kabulü: [DOLDUR / UYGULANMAZ]
 
 ## İşlem yetkisi
 

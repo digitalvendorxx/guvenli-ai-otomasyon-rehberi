@@ -17,6 +17,8 @@ Bu yüzeyler tek bir “kalite puanı” içinde kaybolmamalıdır. Bir görsel 
 
 ## 2. Kaynak onayını doğru dosyaya bağla
 
+Fotoğrafın yükleme kopyasında C2PA kaldırılıyorsa [metadata ve türev kabul sözleşmesini](25-c2pa-ve-fotograf-metadata.md) uygula. Yeni dosya hash'i kaynak onayının üstüne sessizce yazılmaz; eski/yeni dosya ve görüntü korunumu ayrı türev kaydında bağlanır.
+
 Onay kaydı yalnızca proje kimliğine bağlı olmamalıdır. Projedeki dosya değiştiğinde eski onayın otomatik olarak yeni dosyaya taşınması ciddi bir boşluktur.
 
 Örnek kalite kanıtı alanları:

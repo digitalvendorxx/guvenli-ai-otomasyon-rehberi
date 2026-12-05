@@ -2,6 +2,16 @@
 
 [Ana dizin](README.md)
 
+## 2.1 — Hesap, duplicate, istek yoğunluğu ve C2PA
+
+- ChatGPT dahili tarayıcısında mağaza ve hesap operasyonu yapmama kuralı.
+- Aynı bağlantı hedefinde ikinci aktif hesap bağını engelleme; aynı hesabın tekrarını mevcut bağda işleme.
+- Mevcut taslak/ilan ve yayın geçmişiyle duplicate ilan önleme; belirsiz create sonucunu önce uzlaştırma.
+- UI/cron/worker için ortak kota, 429 beklemesi, sınırlı backoff/jitter ve terminal polling'i durdurma.
+- Orijinali koruyarak fotoğrafın yükleme kopyasındaki gömülü C2PA bloğunu kaldırma; son dosyada yokluk ve görüntü korunumu kontrolü.
+- Değişen dosya hash'ini ayrı türev kabul kaydına bağlama.
+- İşlem profili, görsel manifesti, görev/kabul listesi ve yeni yükleme öncesi şablonuna bu kontrollerin eklenmesi.
+
 ## 2.0 — Uygulama sözleşmeleri ve niş senaryolar
 
 Temel rehber, proje talimatı ve görev metni korunarak ayrıntılı modüller eklendi. İlk sürümün genel ilkeleri; belirli hata ve operasyon sınırlarında uygulanabilecek sözleşmelere genişletildi.

@@ -1,6 +1,6 @@
 {
   "_aciklama": "Sentetik tasarim ornegidir. Hicbir araca kendiliginden yetki veya ayar uygulamaz. null limitler doldurulmadan ucretli ya da dis yazma islemi baslatilmaz.",
-  "profil_surumu": "ornek-v1",
+  "profil_surumu": "ornek-v2",
   "ortam": "yerel-sentetik",
   "islem_yetkileri": {
     "yerel_inceleme": true,
@@ -9,12 +9,19 @@
     "dis_yazma": false,
     "ucretli_istek": false,
     "yayin": false,
-    "kullanici_tarayicisi": false
+    "kullanici_tarayicisi": false,
+    "chatgpt_dahili_tarayicisinda_hesap_operasyonu": false
   },
   "hedef": {
     "hesap_referansi": null,
     "magaza_referansi": null,
     "kaynak_referansi": null
+  },
+  "baglanti": {
+    "ayni_hedefte_tek_aktif_hesap": true,
+    "ikinci_hesapta_sessiz_uzerine_yaz": false,
+    "bekleyen_isin_dis_hesabi_sabit": true,
+    "hesaplar_arasi_token_cerez_karistir": false
   },
   "saglayici": {
     "profil_referansi": null,
@@ -35,13 +42,36 @@
     "tasarim_tarifi_kapsami": "ortak-varlik-havuzu",
     "artwork_kapsami": "ortak-varlik-havuzu",
     "ayni_is_retry_kimligi_korunur": true,
-    "arsiv_kullanilmis_rezervasyonu_bosaltir": false
+    "arsiv_kullanilmis_rezervasyonu_bosaltir": false,
+    "duplicate_ilan_engeli_zorunlu": true,
+    "belirsiz_create_uzlastirmadan_tekrar": false,
+    "eksik_envanter_okumasi_duplicate_yok_sayilir": false
+  },
+  "istek_yonetimi": {
+    "surecler_arasi_ortak_kota": true,
+    "hesap_basi_hiz_limiti": null,
+    "endpoint_hiz_limitleri": {},
+    "burst_limiti": null,
+    "retry_after_uygula": true,
+    "ortak_cooldown": true,
+    "sinirli_backoff_ve_jitter": true,
+    "terminal_durumda_polling_dur": true,
+    "kota_icin_hesap_anahtar_proxy_dondur": false
   },
   "gorsel": {
     "kaynak_onayi_tam_hash_ve_politikaya_bagli": true,
     "her_mockup_ayni_kaynagi_kullanir": true,
     "ilk_gorsel_uygulanmis_mockup": true,
-    "yukleme_retry_yeniden_uretir": false
+    "yukleme_retry_yeniden_uretir": false,
+    "metadata": {
+      "orijinali_koru": true,
+      "teslim_kopyasinda_gomulu_c2pa_kaldir": true,
+      "son_dosyada_yokluk_dogrulamasi_zorunlu": true,
+      "bilinmeyen_okuma_sonucunda_yukleme": false,
+      "renk_yonelim_alfa_ve_kaliteyi_koru": true,
+      "yeni_hash_icin_turev_kabul_kaydi_zorunlu": true,
+      "gerekli_platform_beyanlarini_koru": true
+    }
   },
   "kargo": {
     "tasiyici_yasak_listesi": [],

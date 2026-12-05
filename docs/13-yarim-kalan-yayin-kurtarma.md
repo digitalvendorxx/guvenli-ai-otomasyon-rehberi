@@ -2,6 +2,8 @@
 
 [Ana dizine dön](../README.md)
 
+Yeni dış kayıt oluşturmadan önce [duplicate ilan kapısı](23-duplicate-ilan-onleme.md) uygulanır. Mevcut taslak/ilan geçmişi ve belirsiz create sonucu sıradan retry ile atlanamaz.
+
 Bir ürünün kaynak görseli hazır, mockup’ları kaydedilmiş ve dış platformda taslağı oluşmuş olabilir; yalnızca sonraki yükleme adımı kesilmiş olabilir. Böyle bir durumda bütün üretim zincirini baştan başlatmak, yeni ücret ve mükerrer ilan üretir. Kurtarma akışı hangi kısmın gerçekten tamamlandığını kanıtlayarak devam etmelidir. Bu bölüm bir tasarım sözleşmesidir; herhangi bir gerçek hesabın veya yayının mevcut durumunu bildirmez.
 
 ## 1. Birbirinden ayrı üç kimlik

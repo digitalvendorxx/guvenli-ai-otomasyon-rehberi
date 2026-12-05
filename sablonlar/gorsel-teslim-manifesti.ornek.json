@@ -1,6 +1,6 @@
 {
   "_aciklama": "Bos teslim sozlesmesi ornegi; gercek dosya, kimlik veya onay tasimaz. null alanlar tamamlanmis sayilmaz.",
-  "manifest_surumu": "ornek-v1",
+  "manifest_surumu": "ornek-v2",
   "urun_baglami": null,
   "sahip_baglami": null,
   "kaynak": {
@@ -13,6 +13,21 @@
     "onay_kaniti": null
   },
   "galeri": [],
+  "teslim_metadata_turevi": {
+    "orijinal_dosya": null,
+    "orijinal_sha256": null,
+    "teslim_dosyasi": null,
+    "teslim_sha256": null,
+    "tespit_edilen_bicim": null,
+    "kullanilan_arac_ve_surum": null,
+    "c2pa_okuma_durumu_once": null,
+    "c2pa_okuma_durumu_sonra": null,
+    "gomulu_c2pa_yoklugu_dogrulandi": false,
+    "goruntu_esdegerligi": null,
+    "renk_yonelim_alfa_kontrolu": null,
+    "turev_kabul_kaydi": null,
+    "gerekli_platform_beyani_korundu": false
+  },
   "galeri_ogesi_sozlesmesi": {
     "dosya": null,
     "rol": null,

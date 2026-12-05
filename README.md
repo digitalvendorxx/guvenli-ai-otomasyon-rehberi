@@ -1,6 +1,6 @@
 # Güvenli AI Geliştirme ve Otomasyon Çalışma Sistemi
 
-**Sürüm 2.0 — 21 uygulama modülü, 8 uyarlama şablonu ve temel çalışma rehberi.**
+**Sürüm 2.1 — 25 uygulama modülü, 9 uyarlama şablonu ve temel çalışma rehberi.**
 
 AI ile araç, pazaryeri içerik sistemi ve operasyon otomasyonu geliştirenler için Türkçe çalışma standardı. Odak; aynı işi iki kez yapmamak, belirsiz dış sonuçta ücretli döngüye girmemek, yanlış hesaba yazmamak ve sonucu doğrulamadan tamamlandı dememektir.
 
@@ -41,6 +41,10 @@ Markdown kuralları ve örnek JSON dosyaları erişim kontrolünü kendiliğinde
 | [19 — Kabul senaryoları](docs/19-kabul-testleri-ve-senaryolar.md) | Çift işlem, dosya onayı, kısmi yükleme, iade, kargo, migration ve yayın kontrolleri |
 | [20 — Ödeme, webhook ve erişim](docs/20-odeme-webhook-ve-erisim.md) | Linkin doğruluğu ve erişimin verilmesi arasındaki sözleşme, tekrar olaylar |
 | [21 — Oturum ve entegrasyon](docs/21-oturum-erisim-ve-entegrasyon-sozlesmesi.md) | Mevcut auth'u anlamadan servis değiştirmeme, hesap/scope/sahiplik, istemci geçişi |
+| [22 — Tarayıcı ve hesap bağlantısı](docs/22-tarayici-ve-hesap-baglantisi.md) | ChatGPT tarayıcısında hesap operasyonu yapmama, aynı hedefte tek aktif hesap bağı |
+| [23 — Duplicate ilan önleme](docs/23-duplicate-ilan-onleme.md) | Yeni ilan öncesi mevcut dış kimlik, taslak/ilan envanteri ve belirsiz create uzlaştırması |
+| [24 — İstek kotası ve yoğunluk](docs/24-istek-kotasi-ve-yogunluk.md) | Süreçler arası ortak hız/eşzamanlılık, 429 cooldown, sınırlı retry, terminal polling |
+| [25 — C2PA ve fotoğraf metadata](docs/25-c2pa-ve-fotograf-metadata.md) | Orijinali koruyup yükleme kopyasında gömülü C2PA kaldırma, son dosya ve türev hash kabulü |
 
 Modüller; veri alanları, değişmezler, karar tabloları, hata/kurtarma senaryoları, kabul kontrolleri ve dar görev metinleri içerir.
 
@@ -55,6 +59,8 @@ Modüller; veri alanları, değişmezler, karar tabloları, hata/kurtarma senary
 - **Ödeme linki veya paket erişimi:** 20 → 21 → 11.
 - **Birden fazla geliştirici ve canlı hedef:** 01 → 15 → 18 → 19.
 - **Kendi yöntemini özel verisiz paylaşma:** 17 → 18; temiz dosya izin listesi kullanın.
+- **Hesap bağlama ve ilan yükleme:** 22 → 23 → 24; tek aktif bağı, mevcut ilanı ve ortak kotayı doğrulayın.
+- **Fotoğraf yükleme kopyası hazırlama:** 05 → 25 → yükleme öncesi kontrol; orijinali ve kaynak onayını koruyun.
 
 ## Uyarlama şablonları
 
@@ -68,6 +74,7 @@ Modüller; veri alanları, değişmezler, karar tabloları, hata/kurtarma senary
 | [Yayın kontrolü](sablonlar/release-kontrolu.md) | Uzak kaynak, paket, çalışan sürüm, migration ve canlı davranış kanıtı |
 | [Görev devri](sablonlar/gorev-devri.md) | Teşhis, uygulama, yerel kontrol ve dış doğrulamayı ayrı aktarma |
 | [Tedarikçi dosya profili](sablonlar/tedarikci-dosya-profili.md) | Ölçü/tolerans, kesim, belge sayfa rolü ve mevcut etiket gereksinimleri |
+| [Yükleme öncesi kontrol](sablonlar/yukleme-oncesi-kontrol.md) | Tarayıcı/hesap, duplicate, ortak kota, C2PA ve fotoğraf türevi kabul kapısı |
 
 Boş veya null alanlar tamamlanmış bilgi değildir. Özellikle hedef, bütçe ve izin alanları doldurulmadan bunlara bağlı dış işlem başlatılmaz. Şablonların gerçek verilerle doldurulmuş özel kopyalarını bu depoya geri koymayın.
 

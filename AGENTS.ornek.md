@@ -51,6 +51,10 @@ Alanlar doldurulmadıysa yalnızca güvenle yapılabilecek inceleme ve hazırlı
 
 ## Otomasyon
 
+- ChatGPT'nin dahili tarayıcısında mağaza oturumu, hesap bağlama veya hesap operasyonu yapma; izinli API/backend/CLI yolunu kullan.
+- Aynı bağlantı hedefinde ikinci aktif hesap bağlama; aynı hesabın tekrarını mevcut bağda işle. Hesap/token/çerez bağlamlarını karıştırma.
+- Duplicate ilan girme. Mevcut taslak/ilan ve yayın geçmişini kontrol et; belirsiz create sonucunu uzlaştırmadan yeni create gönderme.
+- UI, cron ve worker için ortak istek kotası kullan; 429 beklemesini paylaş, sınırlı backoff/jitter uygula, terminal polling'i durdur. Hesap/anahtar döndürerek kotayı aşma.
 - İş durumlarını, işlem tekilliğini, eşzamanlı sahiplenmeyi ve kurtarmayı tasarla.
 - Aynı olay tekrar geldiğinde dış etkileri çoğaltma; mümkünse sağlayıcı tarafı idempotency kullan.
 - Zaman aşımında dış işlemin gerçekleşmiş olabileceğini hesaba kat. Belirsiz sonucu uzlaştırmadan tekrar yazma.
@@ -61,6 +65,7 @@ Alanlar doldurulmadıysa yalnızca güvenle yapılabilecek inceleme ve hazırlı
 
 ## Algoritma ve SEO
 
+- Fotoğrafın yükleme kopyasında gömülü C2PA / Content Credentials bloğunu kaldır; orijinali koru ve son dosyada yokluğu desteklenen araçla doğrula. Renk/yönelim/kaliteyi koru; yeni dosya hash'ini ayrı türev kabul kaydına bağla ve gerekli platform beyanlarını sürdür.
 - Girdileri, birimleri, boş/sıfır ayrımını, yuvarlama ve sınır kurallarını açık tut.
 - Bilinmeyen maliyeti sıfır veya tahmini veriyi doğrulanmış veri gibi gösterme.
 - İç puanı arama motorunun ya da pazaryerinin gerçek sıralama puanı gibi sunma.
@@ -97,3 +102,6 @@ Paketi projeye alıyorsan aşağıdaki yolları gerçek proje yerleşimine uyarl
 - Kullanıcı akışı ve güvenlik: [16](docs/16-urun-akislari-ve-dogru-geribildirim.md), [17](docs/17-guvenlik-ve-veri-sizintisi.md).
 - Görev devri ve kabul: [18](docs/18-ajan-hafiza-ve-handoff.md), [19](docs/19-kabul-testleri-ve-senaryolar.md).
 - Ödeme/erişim: [20](docs/20-odeme-webhook-ve-erisim.md), [21](docs/21-oturum-erisim-ve-entegrasyon-sozlesmesi.md).
+- Tarayıcı/hesap bağlama: [22](docs/22-tarayici-ve-hesap-baglantisi.md).
+- Duplicate ilan ve ortak istek kotası: [23](docs/23-duplicate-ilan-onleme.md), [24](docs/24-istek-kotasi-ve-yogunluk.md).
+- Fotoğrafta C2PA ve teslim kopyası: [25](docs/25-c2pa-ve-fotograf-metadata.md).

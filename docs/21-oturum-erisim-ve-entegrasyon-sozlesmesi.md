@@ -2,6 +2,8 @@
 
 [Ana dizin](../README.md)
 
+Operasyon kanalı ve tek hedefte hesap bağı için [tarayıcı/hesap kuralları](22-tarayici-ve-hesap-baglantisi.md) geçerlidir: ChatGPT dahili tarayıcısında hesap operasyonu yapılmaz; aynı bağlantı yuvasına ikinci aktif hesap sessizce eklenmez.
+
 Bir entegrasyon hatasında ilk çözüm yeni kimlik sağlayıcısı veya yeni veri tabanı kurmak değildir. Önce uygulamanın mevcut kullanıcı, oturum, rol, hesap ve dış bağlantı sözleşmesi anlaşılmalıdır. Bu modül belirli bir ürünün mevcut mimarisini tarif etmez; inceleme ve değişiklik kuralları verir.
 
 ## 1. Kimlik zincirini çıkar

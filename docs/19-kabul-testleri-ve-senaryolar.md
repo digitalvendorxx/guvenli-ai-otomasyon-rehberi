@@ -88,6 +88,20 @@ Saf dönüşüm ve yuvarlama için birim testi uygundur. Sahiplik, transaction v
 
 Geri alınabilir düşük etkili belge değişikliğine büyük bir test altyapısı kurmak gerekli değildir. Buna karşılık ücretli tekrar veya yanlış hesap erişimi gibi sınırlar yalnızca manuel gözleme bırakılmamalıdır. Her testin hangi hatayı yakalayacağını bil.
 
+## 9. Hesap, duplicate, kota ve C2PA ek kontrolleri
+
+- ChatGPT dahili tarayıcısı erişilebilir olsa da hesap operasyonu oraya taşınmaz.
+- Aynı bağlantı yuvasına başka hesap callback'i gelirse sessizce üzerine yazılmaz.
+- İki eşzamanlı aynı hesap callback'i tek aktif bağda birleşir.
+- Önceki create cevabı kayıpsa yeni ilan açılmadan uzlaştırılır.
+- Taslak listesinin sadece ilk sayfası okunduysa duplicate yok sayılmaz.
+- UI ve worker aynı hesapta 429 aldığında ortak cooldown uygulanır.
+- İş terminal duruma geçtiğinde polling durur; retry yeni create'e dönüşmez.
+- EXIF boş ama C2PA taşıyan dosya temiz kabul edilmez.
+- Metadata okuyucusu biçimi desteklemiyorsa C2PA yok denmez.
+- C2PA kaldırılmış kopyada renk/yönelim/kalite ve orijinal korunur.
+- Yeni dosya hash'i eski onaya sessizce takılmaz; türev kabul bağı doğrulanır.
+
 ## Dar görev metni
 
 > Değişikliğin etkilediği bu katalog senaryolarını seç. Önkoşul, tetik, kalıcı sonuç ve dış etki sayısını açıkça yaz. Önce ilgili dar testleri çalıştır; gerekli entegrasyon sınırlarını ekle. Çalıştırılmayan senaryoları geçmiş gibi raporlama ve gerçek veriyi fixture'a taşıma.

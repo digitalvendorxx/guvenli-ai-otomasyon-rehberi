@@ -1,8 +1,8 @@
 # Güvenli AI Geliştirme, Otomasyon ve SEO Çalışma Standardı
 
-Sürüm: 2.0 · Dil: Türkçe · Biçim: paylaşılabilir çalışma rehberi
+Sürüm: 2.1 · Dil: Türkçe · Biçim: paylaşılabilir çalışma rehberi
 
-Bu dosya temel çerçevedir. Ayrıntılı uygulama sözleşmeleri, hata senaryoları ve şablonlar için [21 modüllük ana dizini](README.md) kullanın. Referans tekilliği, kalite kanıtı, ücretli kurtarma, sipariş/finans, migration ve ödeme erişimi gibi niş konular ayrı dosyalarda açılmıştır.
+Bu dosya temel çerçevedir. Ayrıntılı uygulama sözleşmeleri, hata senaryoları ve şablonlar için [25 modüllük ana dizini](README.md) kullanın. Referans tekilliği, kalite kanıtı, ücretli kurtarma, sipariş/finans, migration, ödeme erişimi, tarayıcı/hesap sınırı, duplicate ilan, ortak istek kotası ve C2PA temizliği ayrı dosyalarda açılmıştır.
 
 ## 1. Amaç
 
